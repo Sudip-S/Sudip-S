@@ -25,7 +25,7 @@ I'm a passionate developer and aspiring Technopreneur who loves to explore new t
 
 ## 📈 GitHub Stats
 
-![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sudip-S&show_icons=true&hide_border=true)
+![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sudip-S&show_icons=true&hide_border=true&hide_rank=true)
 
 ## 🏆 Achievements
 
